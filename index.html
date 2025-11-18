@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>With Wisper Flow.</title>
+</head>
+<body>
+    <script>
+        var arr1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        for (var i = 0; i < 9; i++) {
+            document.writeln(" 7 * " + arr1[i] + " = " + 7 * arr1[i] + "<br>");
+
+        }
+        document.write("<hr>");
+        for (var i = 0; i < 100; i++) {
+            if (i % 2 == 0) {
+                document.writeln(i + "<br>")
+            }
+        }
+        document.write("<hr>");
+        var arr2 = [280, 60, 190, 950];
+        for (var i = 0; i < arr2.length; i++) {
+            document.writeln("10 *" + arr2[i] + "=" + 10 * arr2[i] + "<br>")
+        }
+        document.writeln("<hr>");
+        function multiply(number) {
+            return 10 * number;
+
+        }
+
+        var newarr = arr2.map(multiply)
+        document.writeln(newarr);
+
+
+
+
+    </script>
+    </body>
+    
+    </html>
+</body>
+</html>
